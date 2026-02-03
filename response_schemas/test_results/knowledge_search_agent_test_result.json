@@ -1,0 +1,23 @@
+{
+  "agent_name": "Knowledge Search Agent",
+  "agent_id": "69827917c1ca23b545fa0c80",
+  "test_message": "What are the key features of the knowledge search system?",
+  "expected_purpose": "Searches uploaded PDF documents to answer user queries accurately, retrieves relevant passages, synthesizes comprehensive responses with source citations",
+  "timestamp": "2026-02-03T22:40:30.686071",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "answer": "The key features of the knowledge search system include: 1) Searching the knowledge base for relevant information based on user queries, 2) Retrieving relevant passages from documents, 3) Synthesizing comprehensive responses by combining information from multiple sources when needed, 4) Providing source citations, 5) Maintaining conversational context for follow-up questions, and 6) Ensuring accuracy by basing all answers strictly on the available documents.",
+      "sources": [],
+      "context_maintained": true,
+      "query_understood": "What are the main capabilities and functions of the knowledge search system?"
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2023-11-27T16:32:49Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"answer\": \"The key features of the knowledge search system include: 1) Searching the knowledge base for relevant information based on user queries, 2) Retrieving relevant passages from documents, 3) Synthesizing comprehensive responses by combining information from multiple sources when needed, 4) Providing source citations, 5) Maintaining conversational context for follow-up questions, and 6) Ensuring accuracy by basing all answers strictly on the available documents.\",\n    \"sources\": [],\n    \"context_maintained\": true,\n    \"query_understood\": \"What are the main capabilities and functions of the knowledge search system?\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Knowledge Search Agent\",\n    \"timestamp\": \"2023-11-27T16:32:49Z\"\n  }\n}"
+}

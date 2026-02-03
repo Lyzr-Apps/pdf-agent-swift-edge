@@ -1,0 +1,55 @@
+{
+  "workflow_name": "Knowledge Search Workflow",
+  "created_at": "2026-02-03",
+  "agents": [
+    {
+      "agent_id": "69827917c1ca23b545fa0c80",
+      "agent_name": "Knowledge Search Agent",
+      "agent_type": "knowledge_search",
+      "node_id": "knowledge_search_agent",
+      "has_knowledge_base": true,
+      "rag_id": "698279063baf38c4fa584a7a",
+      "rag_name": "knowledgesearchpdfsuquh"
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "rag_id": "698279063baf38c4fa584a7a",
+      "rag_name": "knowledgesearchpdfsuquh",
+      "collection_name": "knowledgesearchpdfsuquh",
+      "description": "Knowledge base for storing and searching user-uploaded PDF documents"
+    }
+  ],
+  "workflow_structure": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "User Query",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "knowledge_search_agent",
+        "type": "Agent",
+        "label": "Knowledge Search Agent",
+        "nodeCategory": "agent"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Search Results",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "knowledge_search_agent"
+      },
+      {
+        "source": "knowledge_search_agent",
+        "target": "output_node"
+      }
+    ]
+  }
+}
